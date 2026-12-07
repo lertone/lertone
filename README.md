@@ -12,6 +12,9 @@
 
 ## 🧰 在做的项目
 
+**[Log Trace](https://github.com/lertone/logtrace)** — 本地优先的 Agent 记账与项目工作台：桌面端 + Android + 本地用量网关，追踪任务、待办、Token 与耗时。
+`Rust` `Tauri` `React Native` `Windows / Android`
+
 **[PixPeel](https://github.com/lertone/PixPeel)** — 一键把一张图拆成多个透明底贴纸，桌面端 + 中英双语 Web。
 `JavaScript` `Canvas` `图像处理`
 
